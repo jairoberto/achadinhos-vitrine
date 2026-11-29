@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vitrine de Achadinhos | Mercado Livre, Shopee e Shein</title>
+  <meta name="description" content="Seleção diária de achadinhos e promoções do Mercado Livre, Shopee e Shein." />
+  <link rel="canonical" href="https://jairoberto.github.io/achadinhos-vitrine/" />
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 48px; }
+    header { margin-bottom:20px; }
+    h1 { margin:0 0 6px; font-size:clamp(1.5rem,3.5vw,2.1rem); }
+    .sub { margin:0; color:var(--muted); }
+    .wa-cta { margin:18px 0; background:#ecfdf5; border:1px solid #a7f3d0; border-radius:16px; padding:16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+    .wa-cta p { margin:4px 0 0; font-size:14px; color:#065f46; }
+    .wa-btn { background:#059669; color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:12px; white-space:nowrap; }
+    .controls { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0; align-items:center; }
+    .filter-btn { border:1px solid var(--border); background:#fff; padding:8px 14px; border-radius:999px; cursor:pointer; font-weight:600; }
+    .filter-btn.active { background:#0f172a; color:#fff; border-color:#0f172a; }
+    .search { flex:1; min-width:200px; padding:9px 14px; border:1px solid var(--border); border-radius:999px; font-size:14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; }
+    .item { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; display:flex; flex-direction:column; transition:transform .15s ease; }
+    .item:hover { transform:translateY(-2px); }
+    .thumb { aspect-ratio:1/1; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:1px solid var(--border); padding:8px; }
+    .thumb img { max-width:100%; max-height:100%; object-fit:contain; }
+    .meta { display:flex; flex-wrap:wrap; gap:6px; padding:12px 12px 0; align-items:center; }
+    .badge { font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; }
+    .cat { font-size:11px; color:var(--muted); }
+    .price { font-size:12px; font-weight:700; color:#15803d; margin-left:auto; }
+    .item h2 { font-size:15px; margin:8px 12px 14px; line-height:1.35; }
+    footer { margin-top:28px; text-align:center; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Vitrine de Achadinhos</h1>
+      <p class="sub">Ofertas selecionadas no Mercado Livre, Shopee e Shein.</p>
+    </header>
+    <aside class="wa-cta"><div><strong>Não perca nenhum achadinho!</strong><p>Receba ofertas relâmpago e cupons direto no nosso Canal do WhatsApp.</p></div><a class="wa-btn" href="https://whatsapp.com/channel/0029VbC2aBODp2QAWN93RU0p" target="_blank" rel="noopener noreferrer">Entrar no Canal do WhatsApp</a></aside>
+    <div class="controls">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="mercadolivre">Mercado Livre</button>
+      <button class="filter-btn" data-filter="shopee">Shopee</button>
+      <button class="filter-btn" data-filter="shein">Shein</button>
+      <input id="q" class="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto" />
+    </div>
+    <section class="grid" id="grid">
+      <a class="item" data-store="mercadolivre" data-title="capa de celular borboletas para galaxy m23 5g" href="https://jairoberto.github.io/achadinhos-vitrine/p/capa-de-celular-borboletas-para-galaxy-m23-5g-489838/"><div class="thumb"><img src="https://jairoberto.github.io/achadinhos-vitrine/images/capa-de-celular-borboletas-para-galaxy-m23-5g-489838.jpg" alt="Capa de Celular Borboletas para Galaxy M23 5G" loading="lazy" /></div><div class="meta"><span class="badge" style="background:#FFE600;color:#2D3277">Mercado Livre</span><span class="cat">Eletrônicos</span></div><h2>Capa de Celular Borboletas para Galaxy M23 5G</h2></a>
+    </section>
+    <aside class="wa-cta"><div><strong>Não perca nenhum achadinho!</strong><p>Receba ofertas relâmpago e cupons direto no nosso Canal do WhatsApp.</p></div><a class="wa-btn" href="https://whatsapp.com/channel/0029VbC2aBODp2QAWN93RU0p" target="_blank" rel="noopener noreferrer">Entrar no Canal do WhatsApp</a></aside>
+    <footer>Atualizado automaticamente. Links de afiliado podem gerar comissão sem custo extra para você.</footer>
+  </main>
+  <script>
+    (function(){
+      var active='all', q=document.getElementById('q'), items=[].slice.call(document.querySelectorAll('.item'));
+      function apply(){
+        var term=(q&&q.value||'').trim().toLowerCase();
+        items.forEach(function(el){
+          var okStore=(active==='all'||el.getAttribute('data-store')===active);
+          var okTerm=(!term||(el.getAttribute('data-title')||'').indexOf(term)!==-1);
+          el.style.display=(okStore&&okTerm)?'flex':'none';
+        });
+      }
+      [].forEach.call(document.querySelectorAll('.filter-btn'),function(btn){
+        btn.addEventListener('click',function(){
+          [].forEach.call(document.querySelectorAll('.filter-btn'),function(b){b.classList.remove('active');});
+          btn.classList.add('active'); active=btn.getAttribute('data-filter'); apply();
+        });
+      });
+      if(q) q.addEventListener('input', apply);
+    })();
+  </script>
+</body>
+</html>

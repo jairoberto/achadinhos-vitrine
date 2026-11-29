@@ -84,6 +84,26 @@
     .related { margin-top:26px; }
     .related h2 { font-size:18px; margin:0 0 12px; }
   </style>
+  <!-- ga4-start -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WEMFNEEZ25"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WEMFNEEZ25');
+  document.addEventListener('click', function(ev){
+    var el = ev.target && ev.target.closest ? ev.target.closest('[data-ga-event]') : null;
+    if(!el) return;
+    gtag('event', el.getAttribute('data-ga-event'), {
+      store: el.getAttribute('data-store') || '',
+      category: el.getAttribute('data-category') || '',
+      slug: el.getAttribute('data-slug') || '',
+      target: el.getAttribute('data-ga-target') || '',
+      transport_type: 'beacon'
+    });
+  });
+</script>
+<!-- ga4-end -->
 </head>
 <body>
   <main class="wrap">

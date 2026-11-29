@@ -45,6 +45,26 @@
     .social-pill { text-decoration:none; background:#f1f5f9; color:#0f172a; border:1px solid var(--border); padding:7px 12px; border-radius:999px; font-size:13px; font-weight:600; }
     footer { margin-top:24px; text-align:center; font-size:12px; color:var(--muted); }
   </style>
+  <!-- ga4-start -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WEMFNEEZ25"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WEMFNEEZ25');
+  document.addEventListener('click', function(ev){
+    var el = ev.target && ev.target.closest ? ev.target.closest('[data-ga-event]') : null;
+    if(!el) return;
+    gtag('event', el.getAttribute('data-ga-event'), {
+      store: el.getAttribute('data-store') || '',
+      category: el.getAttribute('data-category') || '',
+      slug: el.getAttribute('data-slug') || '',
+      target: el.getAttribute('data-ga-target') || '',
+      transport_type: 'beacon'
+    });
+  });
+</script>
+<!-- ga4-end -->
 </head>
 <body>
   <main class="wrap">

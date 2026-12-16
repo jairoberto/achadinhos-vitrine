@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Achadinhos da Sol — Pet</title>
+    <link>https://jairoberto.github.io/achadinhos-vitrine/</link>
+    <description>Achadinhos selecionados na categoria Pet.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 16 Dec 2026 03:24:23 +0000</lastBuildDate>
+    <atom:link href="https://jairoberto.github.io/achadinhos-vitrine/feeds/pet.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Roupa de Natal para Pet Cão e Gato - Achadinhos da Sol</title>
+      <link>https://jairoberto.github.io/achadinhos-vitrine/p/roupa-de-natal-para-pet-cao-e-gato-achadinhos-da-sol-08f9d1/?utm_source=pinterest&amp;utm_medium=pin</link>
+      <guid isPermaLink="false">08f9d1f2e9f84028</guid>
+      <pubDate>Wed, 16 Dec 2026 03:24:23 +0000</pubDate>
+      <description>Achadinho selecionado na Shopee • R$ 10,90 • Categoria: Pet • Confira o link oficial na Vitrine Achadinhos da Sol.</description>
+      <enclosure url="https://jairoberto.github.io/achadinhos-vitrine/images/roupa-de-natal-para-pet-cao-e-gato-achadinhos-da-sol-08f9d1-pin.jpg" type="image/jpeg" length="148170" />
+      <media:content url="https://jairoberto.github.io/achadinhos-vitrine/images/roupa-de-natal-para-pet-cao-e-gato-achadinhos-da-sol-08f9d1-pin.jpg" medium="image" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>
